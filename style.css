@@ -1,0 +1,170 @@
+/* ===== Pengaturan umum ===== */
+body {
+  font-family: "Nunito Sans", Arial, sans-serif;
+  background-color: #F4EAD9;
+  color: #3A2A20;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: Fraunces, Georgia, serif;
+}
+
+h2 {
+  color: #6B4A35;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #3A2A20;
+  color: #F4EAD9;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  margin: 0 0 8px 0;
+  font-size: 38px;
+}
+
+header p {
+  margin: 4px 0;
+  color: #E6D5BC;
+}
+
+/* ===== Isi halaman ===== */
+.isi {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+form {
+  background-color: white;
+  border: 1px solid #E6D5BC;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+  color: #6B4A35;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #C9A57F;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+button {
+  background-color: #6B4A35;
+  color: white;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #3A2A20;
+}
+
+/* ===== Kotak hasil ===== */
+#hasil {
+  display: none;
+  background-color: #EAF6FD;
+  border: 2px solid #4FA3D8;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+#hasil.penuh {
+  background-color: #FEF3F6;
+  border-color: #E88FA7;
+}
+
+#hasil h3 {
+  margin-top: 0;
+}
+
+.kodeLoker {
+  font-family: Fraunces, Georgia, serif;
+  font-size: 38px;
+  font-weight: bold;
+  color: #1B5A87;
+}
+
+/* ===== Denah loker ===== */
+.keterangan {
+  font-size: 14px;
+}
+
+.warna {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background-color: white;
+  border: 1px solid #C9A57F;
+  border-radius: 3px;
+  margin-left: 10px;
+}
+
+#denah {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.blok {
+  background-color: white;
+  border: 1px solid #E6D5BC;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.kotak {
+  background-color: white;
+  border: 1px solid #C9A57F;
+  border-radius: 5px;
+  padding: 8px 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+.terisi {
+  background-color: #F8CAD5;
+  border-color: #E88FA7;
+}
+
+.pilihan {
+  background-color: #BFE1F6;
+  border: 2px solid #4FA3D8;
+  font-weight: bold;
+}
+
+/* ===== Tampilan ponsel ===== */
+@media (max-width: 600px) {
+  #denah {
+    grid-template-columns: 1fr;
+  }
+}

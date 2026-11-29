@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Locker Library</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Smart Locker Library</h1>
+    <p>Cari loker kosong di perpustakaan kampus</p>
+    <p>Kosong: <span id="jumlahKosong">0</span> | Terisi: <span id="jumlahTerisi">0</span></p>
+  </header>
+
+  <div class="isi">
+
+    <h2>Ambil Loker</h2>
+    <form id="formAmbil">
+      <label>Nama lengkap</label>
+      <input type="text" id="nama" placeholder="Contoh: Siti Aisyah" required>
+
+      <label>NIM (huruf dan angka)</label>
+      <input type="text" id="nim" placeholder="Contoh: 2201A0123" pattern="[A-Za-z0-9]{4,20}" title="Huruf dan angka saja, 4-20 karakter" required>
+
+      <label>Institusi</label>
+      <input type="text" id="institusi" placeholder="Contoh: Universitas Jambi" required>
+
+      <label>Lantai tempat membaca</label>
+      <select id="pilihLantai">
+        <option value="0">Lantai 1</option>
+        <option value="1">Lantai 2</option>
+      </select>
+
+      <button type="submit">Cari loker kosong</button>
+    </form>
+
+    <h2>Kembalikan Loker</h2>
+    <form id="formKembali">
+      <label>NIM yang dipakai saat mengambil loker</label>
+      <input type="text" id="nimKembali" placeholder="Masukkan NIM" required>
+      <button type="submit">Kembalikan loker</button>
+    </form>
+
+    <div id="hasil"></div>
+
+    <h2>Denah Loker</h2>
+    <p class="keterangan">
+      <span class="warna"></span> Kosong
+      <span class="warna terisi"></span> Terisi
+      <span class="warna pilihan"></span> Loker kamu
+    </p>
+    <div id="denah"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
